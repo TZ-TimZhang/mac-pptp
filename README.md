@@ -1,5 +1,7 @@
 # M3 Mac 通过 VMware Linux 虚拟机实现 PPTP 内网代理方案
 
+[![Powered by OrcaRouter](https://img.shields.io/badge/Powered_by-OrcaRouter-2563eb)](https://www.orcarouter.ai/ref/ref_4ef868b4f927c7f17607)
+
 ## 架构概览
 
 ```
